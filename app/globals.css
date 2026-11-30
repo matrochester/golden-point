@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display:
+    "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-sans: "Avenir Next", "Segoe UI", sans-serif;
+  --color-field: #10241c;
+  --color-field-deep: #0b1914;
+  --color-gold: #e4b84a;
+  --color-gold-soft: #f3d78a;
+  --color-cream: #f6f1e6;
+  --color-mist: #c5d0c8;
+  --color-line: #2c4a3d;
+}
+
+body {
+  background: var(--color-field);
+  color: var(--color-cream);
+  font-family: var(--font-sans);
+}
