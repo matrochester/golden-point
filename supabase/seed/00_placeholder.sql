@@ -1,0 +1,3 @@
+-- Golden Point seed data is hand-curated in a later milestone.
+-- Do not scrape NRL.com or SuperCoach. Each prompt needs a source note.
+-- No rows yet, so `supabase db reset` has a valid seed path and changes nothing.

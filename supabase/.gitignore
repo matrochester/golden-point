@@ -1,0 +1,4 @@
+# Local Supabase CLI artifacts. Config, migrations, and seed stay tracked.
+.branches/
+.temp/
+.env
